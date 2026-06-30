@@ -1,6 +1,6 @@
 # Secret Word
 
-This project was developed during the React do Zero a Maestria course on Udemy.
+This project was developed during the "React do Zero a Maestria" course on Udemy.
 
 ## Technologies and tools used
 
@@ -10,3 +10,10 @@ This project was developed during the React do Zero a Maestria course on Udemy.
 - JavaScript
 - HTML
 - CSS
+
+## Features
+
+- Random word system
+- Attempt tracking
+- Scoring
+- Game restart
